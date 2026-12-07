@@ -1,5 +1,3 @@
 package com.electromove.platform.eb7737u202111461.charging.domain.exceptions.repositories;
 
-public class ChargingSessionRepository {
-    
-}
+ChargingSession save(ChargingSession session);
